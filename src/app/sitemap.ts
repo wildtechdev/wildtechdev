@@ -8,11 +8,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // meaningfully changes. (The old `new Date()` stamped every route as
   // modified on every request, which tells Google nothing.)
   const now = new Date("2026-09-16");
+  // The homepage and journal index list the latest posts, so they change
+  // whenever a post is published. Stamp them with the newest post date.
+  const latestPost = new Date(
+    Math.max(now.getTime(), ...posts.map((p) => new Date(p.date).getTime())),
+  );
 
   const staticRoutes: MetadataRoute.Sitemap = [
     {
       url: baseUrl,
-      lastModified: now,
+      lastModified: latestPost,
       changeFrequency: "weekly",
       priority: 1.0,
     },
@@ -72,7 +77,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/journal`,
-      lastModified: now,
+      lastModified: latestPost,
       changeFrequency: "weekly",
       priority: 0.8,
     },
