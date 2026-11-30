@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">The six accounts a small business must own</title>
+  <desc id="d">Six account cards: domain registrar, website platform, business email, Google Business Profile, Google Search Console, and the password manager that holds them all. Each card says the business owner is the owner and any helper is invited as a user, not the other way around.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#2a2a2a">
+    <text x="600" y="68" text-anchor="middle" font-size="34" font-weight="700">The keyring every small business should hold</text>
+    <text x="600" y="108" text-anchor="middle" font-size="22" fill="#4b5563">For each account: you are the owner, helpers are invited users</text>
+
+    <rect x="60" y="145" width="340" height="200" rx="14" fill="#ffffff" stroke="#63171d" stroke-width="3"/>
+    <text x="230" y="190" text-anchor="middle" font-size="22" fill="#63171d" font-weight="700">KEY 1</text>
+    <text x="230" y="232" text-anchor="middle" font-size="26" font-weight="700">Domain registrar</text>
+    <line x1="100" y1="258" x2="360" y2="258" stroke="#e5e7eb" stroke-width="2"/>
+    <text x="230" y="292" text-anchor="middle" font-size="22">Owner: you</text>
+    <text x="230" y="324" text-anchor="middle" font-size="22" fill="#4b5563">Helper: invited user</text>
+
+    <rect x="430" y="145" width="340" height="200" rx="14" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2"/>
+    <text x="600" y="190" text-anchor="middle" font-size="22" fill="#63171d" font-weight="700">KEY 2</text>
+    <text x="600" y="232" text-anchor="middle" font-size="26" font-weight="700">Website platform</text>
+    <line x1="470" y1="258" x2="730" y2="258" stroke="#d1d5db" stroke-width="2"/>
+    <text x="600" y="292" text-anchor="middle" font-size="22">Owner: you</text>
+    <text x="600" y="324" text-anchor="middle" font-size="22" fill="#4b5563">Helper: contributor</text>
+
+    <rect x="800" y="145" width="340" height="200" rx="14" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2"/>
+    <text x="970" y="190" text-anchor="middle" font-size="22" fill="#63171d" font-weight="700">KEY 3</text>
+    <text x="970" y="232" text-anchor="middle" font-size="26" font-weight="700">Business email</text>
+    <line x1="840" y1="258" x2="1100" y2="258" stroke="#d1d5db" stroke-width="2"/>
+    <text x="970" y="292" text-anchor="middle" font-size="22">Admin: you</text>
+    <text x="970" y="324" text-anchor="middle" font-size="22" fill="#4b5563">Staff: their own inbox</text>
+
+    <rect x="60" y="375" width="340" height="200" rx="14" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2"/>
+    <text x="230" y="420" text-anchor="middle" font-size="22" fill="#63171d" font-weight="700">KEY 4</text>
+    <text x="230" y="462" text-anchor="middle" font-size="26" font-weight="700">Google Business</text>
+    <text x="230" y="494" text-anchor="middle" font-size="26" font-weight="700">Profile</text>
+    <text x="230" y="534" text-anchor="middle" font-size="22">Primary owner: you</text>
+
+    <rect x="430" y="375" width="340" height="200" rx="14" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2"/>
+    <text x="600" y="420" text-anchor="middle" font-size="22" fill="#63171d" font-weight="700">KEY 5</text>
+    <text x="600" y="462" text-anchor="middle" font-size="26" font-weight="700">Google Search</text>
+    <text x="600" y="494" text-anchor="middle" font-size="26" font-weight="700">Console</text>
+    <text x="600" y="534" text-anchor="middle" font-size="22">Owner: you</text>
+
+    <rect x="800" y="375" width="340" height="200" rx="14" fill="#63171d"/>
+    <text x="970" y="420" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="700">THE RING</text>
+    <text x="970" y="462" text-anchor="middle" font-size="26" fill="#ffffff" font-weight="700">Password manager</text>
+    <text x="970" y="502" text-anchor="middle" font-size="22" fill="#ffffff">Every login above,</text>
+    <text x="970" y="534" text-anchor="middle" font-size="22" fill="#ffffff">plus two-factor turned on</text>
+
+    <text x="600" y="630" text-anchor="middle" font-size="22" fill="#4b5563">If any card names someone else as owner, that is your first fix.</text>
+  </g>
+</svg>

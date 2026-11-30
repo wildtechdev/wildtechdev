@@ -34,6 +34,99 @@ export type Post = {
 
 const allPosts: Post[] = [
   {
+    slug: "website-account-ownership-checkup",
+    title:
+      "Who holds the keys to your website? A one-afternoon ownership checkup",
+    summary:
+      "Your domain, website, email, and Google listing each live in an account, and many small businesses discover too late that someone else owns one of them. The six accounts to check, how to tell who really controls each, and how to take the keys back politely.",
+    date: "2026-11-30",
+    readMinutes: 8,
+    tags: ["Small Business", "Security", "Web", "Tutorial"],
+    content: `Here is a question worth answering before you need to: if your web designer moved away tomorrow, or the employee who set up your email quit, could you still log in to everything that runs your business online?
+
+For a lot of small businesses the honest answer is "probably not." It is rarely anyone's fault. A nephew registered the domain on his own card years ago. A former office manager created the Google listing with her personal Gmail. The designer set up the website under their agency account because it was easier at the time. Everything works fine, right up until the day you need to change something and the person with the keys is not answering.
+
+This post walks through the six accounts that matter, how to tell who actually controls each one, and how to move them into your hands without drama. Set aside one afternoon. You only have to do this once, and then a quick look each year keeps it tidy.
+
+## Why this matters more than it sounds
+
+Your online presence is not one thing. It is a handful of separate accounts at separate companies that happen to point at each other. The domain points to the website. The domain also tells the world where your email goes. Your Google listing points to the website and the phone. Lose control of any one of them and the others start to wobble.
+
+The painful part is that you usually find out at the worst moment: the domain is about to lapse and the renewal reminders are going to someone who left, or a customer reports that your Google hours are wrong and nobody can log in to fix them. Locking down ownership now turns a future emergency into a non-event.
+
+## The six keys
+
+![A diagram of six account cards: domain registrar, website platform, business email, Google Business Profile, Google Search Console, and a password manager that holds them all. Each card shows the business owner as owner and helpers as invited users](/journal/website-account-ownership-checkup-keyring.svg "The keyring: you own every account, helpers get invited access")
+
+### 1. The domain registrar
+
+This is the company where your domain name (yourbusiness.com) is registered: Namecheap, GoDaddy, Cloudflare, Squarespace, and so on. It is the most important key on the ring, because whoever controls the domain controls where your website and email go.
+
+**How to check:** log in to the registrar and confirm the domain shows up in an account under your name and your email address. If you cannot remember which registrar you used, a free lookup at [ICANN's registration data tool](https://lookup.icann.org) will tell you the registrar's name and the expiration date. While you are there, look at the date. If you have ever gotten a scary letter about it, [our guide to fake domain renewal notices](/journal/fake-domain-renewal-notices) explains why the real answer always lives inside this account.
+
+### 2. The website platform
+
+Squarespace, Wix, Google Sites, WordPress hosting, or a custom setup. Somebody has the account that pays the bill and can publish changes.
+
+**How to check:** can you log in yourself, with your own email, and edit a page? If the only login belongs to your designer, ask them to make you the account owner and add themselves as a contributor or collaborator instead. Most platforms have a way to do exactly this. The goal is that a designer works on your site as a guest in your account, not that you are a guest in theirs.
+
+### 3. Business email
+
+If your email ends in @yourbusiness.com, it runs through a provider like Google Workspace, Microsoft 365, Zoho, or your registrar's email service. Someone is the administrator, which means they can reset any mailbox password, including yours.
+
+**How to check:** find out which provider you use and whether you have an administrator login. You should. Employees get their own mailboxes, not the admin keys. If you use free forwarding instead of full mailboxes, the forwarding settings usually live at your registrar, which is one more reason key number one matters. [Our email forwarding comparison](/journal/free-email-forwarding-custom-domain) covers how those setups work.
+
+### 4. Google Business Profile
+
+This is the listing that shows up on Google Maps and in local search results with your hours, photos, and reviews. For many local businesses it gets more eyes than the website does.
+
+Google lets a profile have several people with different levels of access: one primary owner, other owners, and managers. Managers can edit the listing but cannot add or remove people. Google's help page on [managing owners and managers](https://support.google.com/business/answer/3403100) explains each role.
+
+**How to check:** sign in to Google with the account you use for the business and look at the profile's settings for the list of people with access. You want to be the primary owner. If a former employee or marketer is the primary owner and you are only a manager, ask them to transfer primary ownership to you. Google's help pages walk through that transfer, and it takes the current primary owner a few clicks.
+
+If the profile was claimed by someone you can no longer reach at all, Google has a process for requesting access to a listing, though it takes longer. Better to sort it out while everyone is still on speaking terms. [Our local SEO basics post](/journal/local-seo-basics-small-business) covers what to do with the profile once it is firmly yours.
+
+### 5. Google Search Console
+
+Search Console is Google's free dashboard that shows how your site appears in search, which searches bring people in, and whether anything is broken. If someone set up your site properly, they probably connected it. If you followed [the twenty dollar website setup](/journal/twenty-dollar-website-setup), you connected it yourself.
+
+**How to check:** sign in at search.google.com/search-console with your business Google account and see whether your site is listed. If it is not, either nobody set it up, or it was set up under someone else's account. Either way, the fix is to add and verify the site under your own account. Search Console allows more than one owner, so you can add yourself without kicking anyone out, then remove old helpers later.
+
+### 6. The password manager that holds them all
+
+The final key is not an account at a web company. It is the place you keep the other five logins. A password manager (1Password, Bitwarden, the one built into your phone or browser) is far better than a sticky note in the register drawer or a spreadsheet called "passwords."
+
+While you are adding each login, turn on two-factor sign-in (a code from your phone in addition to the password) for every account that offers it. Start with the registrar and the email admin account, since those two can unlock most of the others.
+
+## How to take the keys back without drama
+
+Most of the time, the person holding a key is not hiding anything. They set things up to be helpful, and it never occurred to anyone to hand over ownership. So keep it friendly:
+
+- **Ask for ownership, not passwords.** Every service above has a proper way to invite a person or transfer an account. Asking someone to share their personal password just moves the problem around.
+- **Let helpers stay as helpers.** Your designer can keep contributor access to the website. Your marketer can stay a manager on the Google listing. The point is not to lock people out, it is to make sure the top spot is yours.
+- **Use an email address that belongs to the business.** A shared address like owner@ or admin@ on your own domain survives staff changes better than any one person's inbox.
+- **Do it before anyone leaves.** A handoff during a friendly working relationship takes minutes. The same handoff after a falling out can take weeks.
+
+A landscaper on Johns Island and a salon in Summerville have the same six keys. The details differ, the checklist does not.
+
+## A one-page record for the file
+
+When you are done, write a short note and keep it somewhere safe, alongside your insurance papers or in your password manager's notes. For each of the six keys, list:
+
+- The company name and the website address you use to log in
+- Which email address owns the account
+- Who else has access, and at what level
+- When the yearly bill renews, and which card pays it
+
+That page is worth more than it looks. If you ever bring in a new web person, a bookkeeper, or a business partner, it answers in five minutes what otherwise takes a week of digging. And if something happens to you, it is a kindness to whoever has to keep the doors open.
+
+## Make it a yearly habit
+
+Once the keys are yours, the upkeep is small. Pick a slow week each year (early January works well for a lot of businesses after the holiday rush) and spend twenty minutes confirming each login still works, removing anyone who no longer needs access, and checking that the renewal card has not expired.
+
+If you go through this list and find a key you cannot get back, or a setup tangled enough that you are not sure who owns what, that is a very common situation and usually a quick fix. Send me a note through the contact form. Whether you are in Moncks Corner or across the bridge, I will help you sort out where everything lives and get it into your name.`,
+  },
+  {
     slug: "fake-domain-renewal-notices",
     title:
       "That domain renewal notice in the mail is probably a scam: how to check in two minutes",
