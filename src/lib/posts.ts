@@ -34,6 +34,111 @@ export type Post = {
 
 const allPosts: Post[] = [
   {
+    slug: "asking-customers-for-google-reviews",
+    title: "How to ask customers for Google reviews without breaking the rules",
+    summary:
+      "Reviews decide whether people who find you on Google actually call you, and the businesses with lots of them mostly just ask. A plain-English routine for asking every customer, the shortcuts that Google and the FTC prohibit, and how to answer the reviews that come back, good and bad.",
+    date: "2026-12-07",
+    readMinutes: 8,
+    tags: ["SEO", "Small Business", "Tutorial"],
+    content: `Think about the last time you searched for a plumber, a dentist, or a place to get lunch. You probably looked at the map, glanced at the stars, and read a couple of reviews before you tapped anything. Your customers do the same thing when they find you.
+
+That makes reviews one of the most valuable, and most neglected, things a small business can collect online. The businesses with a long, healthy list of reviews are rarely doing anything clever. They ask, consistently, and they answer what comes back.
+
+This post covers a simple routine for asking every customer, the shortcuts you should never take (some of them are against Google's rules, and some can get you in trouble with the Federal Trade Commission), and how to reply to reviews, including the one-star ones that ruin your afternoon.
+
+## Why reviews matter more than you might think
+
+Reviews do two jobs at once. First, they are part of how Google decides which local businesses to show when someone nearby searches for what you do. [Our local SEO basics post](/journal/local-seo-basics-small-business) covers that side, along with the Google Business Profile that holds your reviews.
+
+Second, and more important, reviews are what a stranger reads right before deciding whether to call you or the next business on the list. A handful of recent, specific reviews from real customers says "this place is open, busy, and treats people well" better than anything you could write about yourself.
+
+The catch is that happy customers rarely leave a review on their own. Unhappy ones are more motivated. If you never ask, your reviews end up describing your worst days instead of your normal ones.
+
+## Step one: get your review link
+
+Before you can ask, you need a direct link that drops customers right onto your review form, so they do not have to hunt for the button.
+
+You get it from your Google Business Profile. Sign in with the Google account that manages your profile, open your profile, and look for the reviews section, where Google offers a "Get more reviews" option that lets you copy a short link or make a QR code. Google moves its buttons around from time to time, so if the screen looks different, [Google's own tips page on getting more reviews](https://support.google.com/business/answer/7035772) has the current steps.
+
+If you cannot get into your Business Profile at all, or someone who no longer works for you is the owner, fix that first. [Our account ownership checkup](/journal/website-account-ownership-checkup) walks through how to get the keys back.
+
+Save the link somewhere you can grab it in two seconds: a note on your phone, a text shortcut, your email signature.
+
+## Step two: ask every customer, the same way
+
+This is the part that matters most, and it is also where well-meaning business owners accidentally break the rules. The routine is simple:
+
+- **Ask everyone.** Not just the customers who seemed thrilled. Everyone who did business with you gets the same request.
+- **Ask soon.** The best moment is right after the job is done or the order is picked up, while the experience is fresh. A day later is fine. A month later, most people have moved on.
+- **Make it one tap.** Send the link by text or email. Print the QR code on receipts, invoices, or a small card at the register. Google's tips page suggests thank-you emails and receipts as natural places for it.
+- **Keep the words plain.** Something like: "Thanks for choosing us. If you have a minute, we would really appreciate a Google review. It helps other people find us." That is all it needs to say.
+- **Do not tell people what to write.** Let customers describe their experience in their own words, with whatever rating they think is fair.
+
+![A four-step loop: do the job well, ask every customer with one link, they write their own words with any rating, and reply to every review. Below it, four things to never do: offer a discount or gift for a review, ask only happy customers, write or buy reviews yourself, and hover while they type it at the counter](/journal/asking-customers-for-google-reviews-loop.svg "The review loop, and the shortcuts to skip")
+
+A landscaper in West Ashley can text the link from the truck as they pull away. A bakery on James Island can put a QR code card next to the register. A contractor in Walterboro can add one line to the bottom of every invoice. The method changes with the business. The habit is the same.
+
+## The shortcuts to skip
+
+Every one of these is tempting, and every one of them can backfire. I am not a lawyer and this is not legal advice, but the rules below come straight from Google and the FTC, and they are worth reading in their own words.
+
+### Do not offer anything in exchange for a review
+
+No discounts, no free item, no entry into a drawing, no "leave us five stars and get ten percent off." Google's [prohibited content policy](https://support.google.com/contributionpolicy/answer/7400114) does not allow businesses to offer incentives for posting a review, changing one, or removing a negative one. Google can remove reviews it decides were bought this way.
+
+The FTC has its own rule here. In 2024 it finalized a rule on [fake reviews and testimonials](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials) that, among other things, prohibits offering rewards for reviews that express a particular sentiment, such as a discount only for five-star reviews. Simply put: if there is a reward attached, leave it out.
+
+### Do not ask only the happy customers
+
+Some review tools send a quick "how did we do?" survey first, then pass only the happy customers on to Google and route everyone else to a private feedback form. Google's policy specifically prohibits discouraging negative reviews or selectively asking for positive ones, so this approach puts your listing at risk. If a review tool you are considering works this way, pick a different one.
+
+### Do not write, buy, or trade reviews
+
+No reviews from yourself, your family, or your staff posing as customers. No services that sell reviews. No "I will review you if you review me" swaps with the shop next door. The FTC rule addresses fake and purchased reviews directly, and Google watches for it too.
+
+### Do not pressure people on the spot
+
+Handing someone a tablet at the counter and waiting while they type is pressure, even when it is friendly. Google's policy also warns against requiring or pressuring customers to leave reviews while they are on the premises. Give them the link or the card and let them do it later, on their own phone.
+
+### Watch out for "review help" sales calls
+
+You may get calls or emails offering to boost your rating or remove your bad reviews for a fee. Treat these with the same suspicion we recommended in [our post on fake domain renewal notices](/journal/fake-domain-renewal-notices). Nobody outside Google can make a legitimate review disappear for money, and buying reviews is exactly what the rules above prohibit.
+
+## Step three: reply to every review
+
+Replying is free and takes a few minutes a week. Your reply is visible to everyone who reads the review, so you are really writing for the next customer.
+
+### Replying to good reviews
+
+Keep it short and human. Thank them by first name if they used one, and mention something specific when you can. "Thanks, Maria, glad the new water heater is keeping up with the cold mornings" beats a copied "Thank you for your business!" every time.
+
+### Replying to bad reviews
+
+This is the hard part. A few ground rules:
+
+- **Wait before you reply.** Give yourself an hour, or a night. Do not answer while you are angry.
+- **Stay calm and brief.** Acknowledge the problem, apologize for the experience where that is fair, and offer to make it right offline: "Please call me directly at the shop so I can sort this out."
+- **Never argue in public, and never share private details.** Even if the customer is flat wrong, a back-and-forth makes you look worse than the original review did. And never post anything about their account, their visit, or their personal information.
+- **Fix what you can.** If the review points at a real problem, fixing it is the best reply of all.
+
+If a review breaks Google's rules (it is spam, it is plainly about a different business, or it contains harassment or hate speech), you can report it from your Business Profile. Google decides whether to remove it. A review you simply disagree with, written by a real customer, will almost certainly stay, which is why a calm public reply matters so much.
+
+## Make it a habit
+
+None of this works as a one-time push. What works is a small, steady routine:
+
+- Add the review link to your invoice, receipt, or follow-up text template so the ask happens automatically.
+- Set a weekly reminder, maybe Monday morning, to read and reply to any new reviews.
+- Every few months, read your reviews as a group. The patterns are free advice about your business.
+
+## The short version
+
+Get your review link from your Google Business Profile. Ask every customer, soon after the job, with one tap and no strings attached. Never offer rewards, never filter out unhappy customers, never fake it. Reply to every review, kindly and briefly, especially the bad ones.
+
+If your Google Business Profile is a mess, you are not sure who controls it, or you want your website to show off the reviews you already have, that is work I do for local businesses. Send me a note through the contact form and I will help you get it sorted.`,
+  },
+  {
     slug: "website-account-ownership-checkup",
     title:
       "Who holds the keys to your website? A one-afternoon ownership checkup",

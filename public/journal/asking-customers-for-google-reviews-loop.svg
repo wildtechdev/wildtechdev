@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">The review loop</title>
+  <desc id="d">Four steps in a loop: do the work well, ask every customer the same way, the customer writes in their own words, and you reply to every review. Below, four things to never do: offer a reward for a review, ask only happy customers, write or post reviews yourself, or pressure people at the counter.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#63171d"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#2a2a2a">
+    <text x="600" y="64" text-anchor="middle" font-size="34" font-weight="700">The review loop</text>
+    <text x="600" y="102" text-anchor="middle" font-size="22" fill="#4b5563">Same ask for everyone, every time, then answer what comes back</text>
+
+    <rect x="40" y="140" width="250" height="170" rx="14" fill="#ffffff" stroke="#63171d" stroke-width="3"/>
+    <text x="165" y="182" text-anchor="middle" font-size="22" fill="#63171d" font-weight="700">STEP 1</text>
+    <text x="165" y="226" text-anchor="middle" font-size="26" font-weight="700">Do the job</text>
+    <text x="165" y="262" text-anchor="middle" font-size="26" font-weight="700">well</text>
+
+    <rect x="330" y="140" width="250" height="170" rx="14" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2"/>
+    <text x="455" y="182" text-anchor="middle" font-size="22" fill="#63171d" font-weight="700">STEP 2</text>
+    <text x="455" y="226" text-anchor="middle" font-size="26" font-weight="700">Ask every</text>
+    <text x="455" y="262" text-anchor="middle" font-size="26" font-weight="700">customer</text>
+    <text x="455" y="292" text-anchor="middle" font-size="22" fill="#4b5563">with one link</text>
+
+    <rect x="620" y="140" width="250" height="170" rx="14" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2"/>
+    <text x="745" y="182" text-anchor="middle" font-size="22" fill="#63171d" font-weight="700">STEP 3</text>
+    <text x="745" y="226" text-anchor="middle" font-size="26" font-weight="700">They write</text>
+    <text x="745" y="262" text-anchor="middle" font-size="26" font-weight="700">their own</text>
+    <text x="745" y="292" text-anchor="middle" font-size="22" fill="#4b5563">words, any rating</text>
+
+    <rect x="910" y="140" width="250" height="170" rx="14" fill="#ffffff" stroke="#63171d" stroke-width="3"/>
+    <text x="1035" y="182" text-anchor="middle" font-size="22" fill="#63171d" font-weight="700">STEP 4</text>
+    <text x="1035" y="226" text-anchor="middle" font-size="26" font-weight="700">Reply to</text>
+    <text x="1035" y="262" text-anchor="middle" font-size="26" font-weight="700">every review</text>
+
+    <line x1="292" y1="225" x2="326" y2="225" stroke="#63171d" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="582" y1="225" x2="616" y2="225" stroke="#63171d" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="872" y1="225" x2="906" y2="225" stroke="#63171d" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M1035,312 L1035,350 L165,350 L165,318" fill="none" stroke="#63171d" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+    <rect x="405" y="332" width="390" height="36" fill="#ffffff"/>
+    <text x="600" y="358" text-anchor="middle" font-size="22" fill="#63171d">what you learn feeds the next job</text>
+
+    <rect x="40" y="400" width="1120" height="235" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+    <text x="600" y="446" text-anchor="middle" font-size="26" font-weight="700" fill="#63171d">Never do these</text>
+    <line x1="80" y1="468" x2="1120" y2="468" stroke="#e5e7eb" stroke-width="2"/>
+    <text x="90" y="516" font-size="24"><tspan fill="#63171d" font-weight="700">✕ </tspan>Offer a discount or gift for a review</text>
+    <text x="90" y="584" font-size="24"><tspan fill="#63171d" font-weight="700">✕ </tspan>Ask only the customers you know are happy</text>
+    <text x="660" y="516" font-size="24"><tspan fill="#63171d" font-weight="700">✕ </tspan>Write or buy reviews yourself</text>
+    <text x="660" y="584" font-size="24"><tspan fill="#63171d" font-weight="700">✕ </tspan>Hover while they type it at the counter</text>
+  </g>
+</svg>
