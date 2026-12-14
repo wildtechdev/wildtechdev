@@ -88,11 +88,63 @@ const offerings = [
   },
 ];
 
+const recentWork = [
+  {
+    stat: "14 releases",
+    when: "in seven weeks",
+    title: "A customer calibration portal, rebuilt in public",
+    description:
+      "Between mid October and early December, a customer facing calibration portal went from version 1.1.6 to 1.14.0. Search now forgives the way people actually type gage IDs (stray dashes, dropped leading zeros, close typos) and suggests the nearest match from the customer's own equipment when nothing fits. Partner lab and customer uploaded certificates joined the certificate list and ZIP downloads, repairing a quiet failure that had broken 97% of uploaded certificate links. It is now the most used part of the store's account area, with about 4,300 views from 142 customers in ninety days.",
+  },
+  {
+    stat: "27 releases",
+    when: "Oct 23 to Dec 9",
+    title: "An operations dashboard leadership actually reads",
+    description:
+      "A web and sales dashboard for the leadership team shipped twenty seven releases in seven weeks: live traffic with bot noise filtered out, customer 360 views, phone call tracking, promise dates, abandoned cart emails. When corporate email scanners pumped two thousand fake visitors into the numbers in forty minutes, the next release caught the pattern and filtered it for good. Decisions get made on real numbers now.",
+  },
+  {
+    stat: "12.5K to 36.4K",
+    when: "approved products, within an hour",
+    title: "Google Shopping unblocked overnight",
+    description:
+      "Google Merchant Center was blocking 55,850 products for a missing shipping weight that NetSuite had known all along. A nightly feed now sends the weights of more than 71,000 online items straight from NetSuite to Google. Within an hour of the first run, approved products nearly tripled.",
+  },
+  {
+    stat: "2 days",
+    when: "idea to live demo",
+    title: "An AI phone line for the web store",
+    description:
+      "It started as an idea from a forum post. One day later, a live number answered around the clock for the online store: it tells callers up front that it is an AI, answers shipping and returns questions from the store's own pages, looks up an order only when the caller provides both the order number and the ship to ZIP, and routes every return or cancellation request to a person for approval. Replies in under two seconds, costs about twenty three dollars a month to run, and not a single NetSuite record, script, or setting was changed to get there.",
+  },
+  {
+    stat: "1 hour to 1 click",
+    when: "every Monday morning",
+    title: "Marketplace pick tickets, automated",
+    description:
+      "Printing the week's marketplace pick tickets took a shipper about an hour every Monday, one order at a time. Now one dashboard button builds a single PDF with every ticket in the house layout, a summary page listing exactly what printed, and protection against printing the same order twice.",
+  },
+  {
+    stat: "300+ hours",
+    when: "a year, found and fixed",
+    title: "Phone payments, traced and then replaced",
+    description:
+      "A twelve month analysis found 1,643 card payments a year being taken over the phone and keyed in by hand, roughly three hundred staff hours, and showed that 98% of them were simply customers paying invoices. The fix shipped in December: a Make a Payment entry in the store's account menu, and emailed links that take a customer straight to paying an invoice.",
+  },
+  {
+    stat: "12 hours",
+    when: "outage to all clear",
+    title: "When the store broke overnight, it was handled",
+    description:
+      "One night the platform's search index quietly emptied itself and the store showed no products: pages loaded, but search, categories, and the product menu came up empty. By mid morning it was diagnosed, rebuilt, and live again, with a vendor case opened for root cause, a written incident report to leadership the same day, and new store health alerts shipped the next day so it can never fail silently again.",
+  },
+];
+
 const whyOperator = [
   {
     title: "We live in it daily",
     description:
-      "We run NetSuite every business day inside a national industrial distributor: purchasing, receiving, inventory, and service operations. The scripts we write are scripts we have to live with on Monday morning.",
+      "We run NetSuite every business day inside a national industrial metrology and calibration distributor: purchasing, receiving, inventory, and service operations. The scripts we write are scripts we have to live with on Monday morning.",
   },
   {
     title: "Ops first, code second",
@@ -195,6 +247,69 @@ export default function NetSuitePage() {
               </ScrollReveal>
             ))}
           </div>
+
+          {/* Recent track record */}
+          <ScrollReveal>
+            <div className="mt-24">
+              <p className="section-label text-xs uppercase tracking-[0.18em] text-muted mb-3 font-[family-name:var(--font-sans)]">
+                Proof
+              </p>
+              <h2 className="text-3xl sm:text-4xl font-[family-name:var(--font-serif)] italic text-heading mb-5">
+                Ninety days inside one NetSuite shop.
+              </h2>
+              <p className="text-body leading-relaxed max-w-2xl mb-14">
+                Everything below shipped between mid September and mid December
+                2026 inside the national metrology and calibration distributor
+                where our founder runs e-commerce and NetSuite operations.
+                Client confidential details stay confidential; the pace and the
+                pattern are the point.
+              </p>
+            </div>
+          </ScrollReveal>
+
+          <div className="space-y-px bg-border">
+            {recentWork.map((item) => (
+              <ScrollReveal key={item.title}>
+                <article className="group relative bg-black hover:bg-surface transition-colors duration-500 py-10 lg:py-12 px-6 lg:px-10 overflow-hidden">
+                  <div
+                    className="absolute inset-0 bg-gradient-to-r from-accent/[0.03] via-transparent to-transparent translate-x-[-100%] group-hover:translate-x-0 transition-transform duration-1000 ease-out pointer-events-none"
+                    aria-hidden="true"
+                  />
+                  <div className="relative flex flex-col lg:flex-row lg:items-start gap-4 lg:gap-12">
+                    <div className="lg:w-[280px] shrink-0">
+                      <p className="text-2xl sm:text-3xl font-[family-name:var(--font-serif)] italic text-accent group-hover:text-accent-bright transition-colors duration-500">
+                        {item.stat}
+                      </p>
+                      <p className="text-[11.5px] font-mono uppercase tracking-[0.16em] text-muted mt-1">
+                        {item.when}
+                      </p>
+                    </div>
+                    <div className="flex-1 min-w-0">
+                      <h3 className="text-xl sm:text-2xl font-[family-name:var(--font-sans)] font-semibold text-heading mb-3">
+                        {item.title}
+                      </h3>
+                      <p className="text-body leading-relaxed">
+                        {item.description}
+                      </p>
+                    </div>
+                  </div>
+                </article>
+              </ScrollReveal>
+            ))}
+          </div>
+
+          <ScrollReveal>
+            <p className="mt-10 text-body leading-relaxed max-w-2xl">
+              And that is just the headlines. Around them sits the steady work:
+              faster sales order and quote entry, unsticking frozen
+              transactions, item lifecycle automation for discontinuations and
+              vendor part supersessions, receiving and transfer tooling, bot
+              forensics, and leadership briefs on stock accuracy, category
+              gaps, and license seats. Every piece of it shipped with a plain
+              English progress report, more than a hundred of them since
+              September. That is what we mean by operator.
+            </p>
+          </ScrollReveal>
 
           {/* Why an operator */}
           <ScrollReveal>

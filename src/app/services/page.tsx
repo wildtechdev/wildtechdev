@@ -91,7 +91,7 @@ const services = [
   {
     title: "NetSuite Consulting",
     description:
-      "SuiteScript development, SuiteQL reporting, integrations, workflow automation, and AI assisted operations for teams that run their business on NetSuite. The difference in our practice: we are not just consultants who configure the system, we are operators who run NetSuite every business day inside a national industrial distributor. The scripts we write are scripts we have to live with on Monday morning, and it shows.",
+      "SuiteScript development, SuiteQL reporting, integrations, workflow automation, and AI assisted operations for teams that run their business on NetSuite. The difference in our practice: we are not just consultants who configure the system, we are operators who run NetSuite every business day inside a national industrial metrology and calibration distributor. The last ninety days alone saw twenty seven dashboard releases, fourteen customer portal releases, an AI phone line built in two days, and a nightly NetSuite feed that nearly tripled the products Google would approve. The scripts we write are scripts we have to live with on Monday morning, and it shows.",
     tags: ["SuiteScript 2.1", "SuiteQL & Saved Searches", "Integrations", "AI Assisted Operations"],
     proofs: [
       { label: "Go deeper: our NetSuite practice", href: "/services/netsuite" },
