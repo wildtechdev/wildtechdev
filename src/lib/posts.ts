@@ -34,6 +34,108 @@ export type Post = {
 
 const allPosts: Post[] = [
   {
+    slug: "small-business-backup-plan",
+    title:
+      "If your computer died tomorrow, what would your business lose? A plain-English backup plan",
+    summary:
+      "Customer lists, invoices, photos, and your website all live somewhere that can fail, get stolen, or get scrambled by ransomware. What to back up, the 3-2-1 rule in plain English, why syncing is not backing up, and the restore test almost everyone skips.",
+    date: "2026-12-14",
+    readMinutes: 8,
+    tags: ["Small Business", "Security", "Tutorial"],
+    content: `Here is a question most small business owners never ask until it is too late: if your laptop were stolen from the truck tonight, or the office computer simply refused to turn on tomorrow morning, what would you lose?
+
+For a lot of businesses the honest answer is "more than I would like to think about." The customer list. Years of invoices and bookkeeping files. The photos of finished jobs you use for marketing. The quote template you spent a weekend getting just right. None of it feels fragile until the one copy of it is gone.
+
+The good news is that a solid backup plan is not complicated. This post covers what to back up, the simple rule the professionals use, why syncing is not backing up, and the one step nearly everybody skips.
+
+## What actually needs a backup
+
+Start by making a list. Walk through a normal week and write down every file or account you would panic about losing. For most small businesses it looks something like this:
+
+- **Customer and contact lists**, whether they live in a spreadsheet, your phone, or a customer management app
+- **Money records**: invoices, estimates, receipts, and bookkeeping files
+- **Photos and videos**, especially before-and-after shots of your work
+- **Documents you reuse**: contracts, price sheets, forms, templates
+- **Email**, if important agreements and customer conversations live there
+- **Your website's content**: the words, photos, and product or service lists
+
+## The 3-2-1 rule, in plain English
+
+The rule backup professionals lean on is called 3-2-1, and the U.S. Cybersecurity and Infrastructure Security Agency (CISA) describes it on its [guide to backing up business data](https://www.cisa.gov/back-business-data). In plain terms:
+
+- **3 copies** of everything important: the original you work from, plus two backups.
+- **2 different kinds of storage**, for example your computer's own drive and a separate external drive, or a drive and a cloud service. If one kind fails, the other probably will not fail the same way at the same time.
+- **1 copy somewhere else**, away from your building. A fire, flood, break-in, or hurricane does not care how many copies you had if they were all on the same desk.
+
+![A diagram of the 3-2-1 backup rule: three copies of your files (the original on your computer, a copy on an external drive, and a copy in the cloud), on two kinds of storage, with one copy kept away from your building. Below it, a reminder to test a restore every few months](/journal/small-business-backup-plan-three-two-one.svg "The 3-2-1 rule: three copies, two kinds of storage, one somewhere else")
+
+Here in the Lowcountry that last part deserves extra attention. A shop in North Charleston or an office on Daniel Island can do everything else right and still lose it all to one bad storm if every copy sits in the same room. A cloud backup counts as "somewhere else," and so does an external drive that goes home with you or into a safe deposit box.
+
+## Syncing is not the same as backing up
+
+This is the misunderstanding I run into most often. Services like Dropbox, Google Drive, OneDrive, and iCloud Drive are wonderful, and many people assume that because their files are "in the cloud," they are backed up. Not quite.
+
+A sync service keeps the same files identical everywhere. That is the whole point of it. But it means that when something goes wrong on your computer, the mistake syncs too:
+
+- Delete a folder by accident, and it disappears from the cloud and from every other device.
+- Save over a good spreadsheet with a bad version, and the bad version is what syncs.
+- If ransomware (malicious software that scrambles your files and demands payment) gets onto your computer, the scrambled files can sync right along with everything else.
+
+Many sync services keep deleted files and older versions for a while, which can save you in a pinch, but how long they keep them depends on the service and your plan. Look it up for the service you use. A real backup is different: it keeps separate copies from different points in time, so you can go back to last Tuesday's version even if today's is ruined.
+
+The practical answer is to use both. Keep syncing for convenience, and add a true backup underneath it.
+
+## A simple setup that works for most small businesses
+
+You do not need a server closet. For a business with one to a handful of computers, this covers the 3-2-1 rule:
+
+1. **Turn on your computer's built-in backup to an external drive.** Macs have Time Machine and Windows has its own File History feature. Plug in an external drive, turn the feature on, and let it run on its own. That is copy number two, on a second kind of storage.
+
+2. **Add a cloud backup service.** Pick a backup service (not just a sync folder) that runs automatically in the background and keeps older versions of your files. That is copy number three, and it lives somewhere else.
+
+3. **Keep at least one copy disconnected.** The Federal Trade Commission's [ransomware guidance for small businesses](https://www.ftc.gov/business-guidance/small-businesses/cybersecurity/ransomware) recommends offline, off-site, encrypted backups of the information your business depends on. "Offline" means a copy that is not plugged in or connected all the time, so an attack on your computer cannot reach it. An external drive you plug in for the weekly backup, then unplug and put away, does this nicely.
+
+4. **Use separate logins for your backups.** Your backup service should have its own strong password and two-factor sign-in (a code from your phone in addition to the password). If someone gets into your email, they should not also get the keys to your backups. [Our account ownership checkup](/journal/website-account-ownership-checkup) covers setting this up across all your important accounts.
+
+A bakery in Mount Pleasant with one office computer and a landscaping crew in North Charleston with three laptops can both follow these four steps. The only difference is how many times you repeat them.
+
+## Online services need a backup too
+
+Big online services are generally reliable at keeping their own systems running. What they are not designed to protect you from is your own mistakes, a former employee deleting things on the way out, or someone getting into your account.
+
+So for the online tools you depend on:
+
+- **Look for an export button.** Most bookkeeping, customer management, and invoicing apps let you export your data as a spreadsheet or file. Do it on a schedule, maybe monthly, and put the export where your other backups go.
+- **Check what your email provider keeps.** Find out how long deleted mail is recoverable and whether your plan includes any extra backup or retention. If not, consider exporting important mailboxes occasionally.
+- **Do not trust a scam's sense of urgency.** A lot of ransomware and account takeovers start with an email or text that rushes you into clicking. The same habits from [our post on fake domain renewal notices](/journal/fake-domain-renewal-notices) apply: slow down, and log in yourself instead of clicking the link.
+
+## Do not forget your website
+
+Your website is a business record too. How you back it up depends on how it was built. Hosted builders like Squarespace, Wix, and Google Sites keep the site running for you, but it is still worth finding out whether your plan lets you restore an earlier version, and keeping your own copy of the things that are hard to recreate: the page text, your photos, and your product or service list. If your site runs on WordPress or a custom setup, ask whoever maintains it two direct questions: "How often is the site backed up, and where?" and "When did you last test restoring it?"
+
+If you are not sure which kind of site you have, [our comparison of website builders and custom sites](/journal/website-builder-vs-custom-site) explains the difference and why it matters for questions like this one.
+
+## The step everyone skips: test a restore
+
+A backup you have never restored from is a hope, not a plan. Drives fail quietly. Backup apps stop running after an update and nobody notices. Settings get changed.
+
+Every few months, pick a file, delete a copy of it (or pretend you did), and get it back from each backup. Can you find it? Does it open? Is it recent? If the answer to any of those is no, you just found the problem on a calm Tuesday instead of during an emergency.
+
+While you are at it, write down where each backup lives and how to restore from it, and keep that note somewhere safe.
+
+## Your next steps this week
+
+- Make the list of files and accounts you cannot afford to lose.
+- Plug in an external drive and turn on Time Machine or File History.
+- Sign up for a true cloud backup service and let it run.
+- Export the data from your most important online apps.
+- Put a reminder on your calendar to test a restore in three months.
+
+An afternoon of setup and a few minutes a month, and a bad day stays a bad day instead of becoming a disaster.
+
+If you would like help setting this up, or you want someone to check that your website and business accounts are actually backed up, that is work I do for local businesses. Send me a note through the contact form and I will help you get it sorted.`,
+  },
+  {
     slug: "asking-customers-for-google-reviews",
     title: "How to ask customers for Google reviews without breaking the rules",
     summary:
