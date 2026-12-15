@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
+import EngravedIcon from "@/components/EngravedIcon";
 import ScrollReveal from "@/components/ScrollReveal";
 
 export const metadata: Metadata = {
@@ -250,20 +251,26 @@ export default function NetSuitePage() {
 
           {/* Recent track record */}
           <ScrollReveal>
-            <div className="mt-24">
-              <p className="section-label text-xs uppercase tracking-[0.18em] text-muted mb-3 font-[family-name:var(--font-sans)]">
-                Proof
-              </p>
-              <h2 className="text-3xl sm:text-4xl font-[family-name:var(--font-serif)] italic text-heading mb-5">
-                Ninety days inside one NetSuite shop.
-              </h2>
-              <p className="text-body leading-relaxed max-w-2xl mb-14">
-                Everything below shipped between mid September and mid December
-                2026 inside the national metrology and calibration distributor
-                where our founder runs e-commerce and NetSuite operations.
-                Client confidential details stay confidential; the pace and the
-                pattern are the point.
-              </p>
+            <div className="mt-24 flex items-start justify-between gap-10">
+              <div className="flex-1 min-w-0">
+                <p className="section-label text-xs uppercase tracking-[0.18em] text-muted mb-3 font-[family-name:var(--font-sans)]">
+                  Proof
+                </p>
+                <h2 className="text-3xl sm:text-4xl font-[family-name:var(--font-serif)] italic text-heading mb-5">
+                  Ninety days inside one NetSuite shop.
+                </h2>
+                <p className="text-body leading-relaxed max-w-2xl mb-14">
+                  Everything below shipped between mid September and mid
+                  December 2026 inside the national metrology and calibration
+                  distributor where our founder runs e-commerce and NetSuite
+                  operations. Client confidential details stay confidential;
+                  the pace and the pattern are the point.
+                </p>
+              </div>
+              <EngravedIcon
+                src="/plates/plate-proof.png"
+                className="hidden sm:block w-28 h-28 lg:w-36 lg:h-36 shrink-0 text-heading/70 -rotate-6 mt-2"
+              />
             </div>
           </ScrollReveal>
 
