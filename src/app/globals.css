@@ -465,29 +465,32 @@ h3:hover .heading-anchor,
 }
 
 /* ====== INPUT ====== */
-.input-line {
-  width: 100%;
-  background: transparent;
-  border: 0;
-  border-bottom: 1px solid var(--color-border);
-  color: var(--color-heading);
-  padding: 12px 0;
-  font-size: 14px;
-  transition: border-color 0.3s ease, padding 0.3s ease, color 0.4s ease;
-}
-.input-line::placeholder {
-  color: var(--color-muted);
-}
-.input-line:focus {
-  outline: none;
-  border-bottom-color: var(--color-accent);
-  padding-bottom: 14px;
-}
-/* Textareas grow with their content on supporting browsers */
-textarea.input-line {
-  field-sizing: content;
-  min-height: 9rem;
-  max-height: 24rem;
+/* Layered so Tailwind utilities (e.g. pl-7 on the journal search) win conflicts */
+@layer components {
+  .input-line {
+    width: 100%;
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid var(--color-border);
+    color: var(--color-heading);
+    padding: 12px 0;
+    font-size: 14px;
+    transition: border-color 0.3s ease, padding 0.3s ease, color 0.4s ease;
+  }
+  .input-line::placeholder {
+    color: var(--color-muted);
+  }
+  .input-line:focus {
+    outline: none;
+    border-bottom-color: var(--color-accent);
+    padding-bottom: 14px;
+  }
+  /* Textareas grow with their content on supporting browsers */
+  textarea.input-line {
+    field-sizing: content;
+    min-height: 9rem;
+    max-height: 24rem;
+  }
 }
 
 /* ====== DIVIDER ====== */
