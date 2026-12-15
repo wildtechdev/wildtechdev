@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
+import EngravedIcon from "@/components/EngravedIcon";
 import ScrollReveal from "@/components/ScrollReveal";
 
 export const metadata: Metadata = {
@@ -45,6 +46,7 @@ const servicesJsonLd = {
 const services = [
   {
     title: "iOS Development",
+    icon: "/icons/icon-ios.png",
     description:
       "We build native iOS applications using Swift and SwiftUI that are designed to last. From the first conversation about what the app should do through design, development, testing, and App Store submission, we handle the full lifecycle. Our own apps are live on the App Store, which means we deal with the same review process, the same guidelines, and the same real-world user feedback that your app will face. That experience shows up in every decision we make during development.",
     tags: ["Swift & SwiftUI", "App Store Submission", "In-App Purchases", "Push Notifications"],
@@ -54,6 +56,7 @@ const services = [
   },
   {
     title: "Windows Development",
+    icon: "/icons/icon-windows.png",
     description:
       "Not everything belongs on a phone or in a browser. Some tools work best as desktop applications, and we build those too. Productivity tools, data processing utilities, and custom business solutions for the Windows ecosystem. Our Windows work has included privately distributed software for national clients where reliability and performance matter more than flashy design.",
     tags: [".NET & WPF", "Custom Utilities", "Data Processing", "Business Automation"],
@@ -61,6 +64,7 @@ const services = [
   },
   {
     title: "Web Development",
+    icon: "/icons/icon-web.png",
     description:
       "We build modern, responsive web applications using Next.js, React, and Tailwind CSS. Every site we ship is fast, accessible, SEO-optimized, and built to look sharp on any screen size. This site is a working example of our approach: server-rendered for speed, designed for clarity, and deployed on infrastructure that scales without babysitting. Recent launches include harborviewpc.org, the custom site we built for our founder's home church, and shepherdshammer.com, the web home of a family-run renovation business in Walterboro, South Carolina.",
     tags: ["Next.js & React", "Responsive Design", "SEO Optimization", "Performance-First"],
@@ -72,6 +76,7 @@ const services = [
   },
   {
     title: "App Store Optimization",
+    icon: "/icons/icon-aso.png",
     description:
       "Getting an app approved is only half the battle. The other half is making sure people can actually find it. We handle keyword optimization, screenshot design, review management, and analytics reporting to increase your app's visibility and downloads. Our own apps compete in crowded categories on the App Store, so the strategies we recommend are the same ones we use ourselves.",
     tags: ["Keyword Optimization", "Screenshot Design", "Review Management", "Analytics"],
@@ -81,6 +86,7 @@ const services = [
   },
   {
     title: "Systems Integration",
+    icon: "/icons/icon-integration.png",
     description:
       "Most businesses run on a patchwork of software, hardware, and third-party services that were never designed to talk to each other. We connect those pieces into unified systems with clean data pipelines and reliable automation. Whether it is linking an ERP system to an e-commerce storefront or bridging legacy equipment with modern dashboards, we build the connective tissue that makes everything work together.",
     tags: ["API Integration", "Data Pipelines", "Legacy Modernization", "Cloud Services"],
@@ -90,6 +96,7 @@ const services = [
   },
   {
     title: "NetSuite Consulting",
+    icon: "/icons/icon-netsuite.png",
     description:
       "SuiteScript development, SuiteQL reporting, integrations, workflow automation, and AI assisted operations for teams that run their business on NetSuite. The difference in our practice: we are not just consultants who configure the system, we are operators who run NetSuite every business day inside a national industrial metrology and calibration distributor. The last ninety days alone saw twenty seven dashboard releases, fourteen customer portal releases, an AI phone line built in two days, and a nightly NetSuite feed that nearly tripled the products Google would approve. The scripts we write are scripts we have to live with on Monday morning, and it shows.",
     tags: ["SuiteScript 2.1", "SuiteQL & Saved Searches", "Integrations", "AI Assisted Operations"],
@@ -99,6 +106,7 @@ const services = [
   },
   {
     title: "Hardware Solutions",
+    icon: "/icons/icon-hardware.png",
     description:
       "Custom hardware design and IoT solutions for environments where off-the-shelf sensors and consumer-grade devices fall short. We build sensor networks, embedded monitoring systems, and precision instruments backed by software that makes the data useful. Viking Sensors is the flagship example: industrial-grade climate monitoring built from scratch and distributed through one of the largest metrology companies in the country.",
     tags: ["IoT Sensors", "Embedded Systems", "Real-Time Dashboards", "Industrial-Grade"],
@@ -182,6 +190,10 @@ export default function ServicesPage() {
                       </span>
                       <span className="w-6 h-px bg-faint group-hover:bg-accent transition-colors duration-500" />
                     </div>
+                    <EngravedIcon
+                      src={service.icon}
+                      className="w-20 h-20 lg:w-24 lg:h-24 mb-4 text-heading/75 group-hover:text-accent transition-colors duration-500"
+                    />
                     <h2 className="text-2xl sm:text-3xl font-[family-name:var(--font-sans)] font-semibold text-heading group-hover:text-accent transition-colors duration-500">
                       {service.title}
                     </h2>
