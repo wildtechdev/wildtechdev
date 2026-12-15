@@ -275,7 +275,9 @@ a:focus-visible {
 .animate-glow-pulse { animation: glow-pulse 5s ease-in-out infinite; }
 .animate-bob { animation: bob 2.2s ease-in-out infinite; }
 .animate-page-enter { animation: page-enter 0.5s var(--ease-out-expo) both; }
-.animate-hero-reveal { animation: hero-reveal 1.1s var(--ease-out-expo) both; }
+/* backwards, not both: holding the final blur(0)/scale(1) keeps the logo on a
+   rasterized compositing layer and it renders soft forever */
+.animate-hero-reveal { animation: hero-reveal 1.1s var(--ease-out-expo) backwards; }
 
 /* Decorative background glows. Dark-tuned by default; light mode dims them
    via --glow-opacity (see theme blocks above). */
