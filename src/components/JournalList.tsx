@@ -3,8 +3,10 @@
 import Link from "next/link";
 import { Suspense } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
+import EngravedIcon from "@/components/EngravedIcon";
 import ScrollReveal from "@/components/ScrollReveal";
 import { formatDate } from "@/lib/format";
+import { plateForTags } from "@/lib/plates";
 
 export type JournalListPost = {
   slug: string;
@@ -110,15 +112,23 @@ function JournalListInner({ posts }: { posts: JournalListPost[] }) {
                 href={`/journal/${post.slug}`}
                 className="block transition-transform duration-300 hover:translate-x-1"
               >
-                <div className="flex items-center gap-3 mb-3 text-[11.5px] font-mono uppercase tracking-[0.22em] text-muted">
-                  <time dateTime={post.date}>{formatDate(post.date)}</time>
-                  <span className="w-4 h-px bg-faint" />
-                  <span>{post.readMinutes} min read</span>
+                <div className="flex items-start gap-6">
+                  <div className="flex-1 min-w-0">
+                    <div className="flex items-center gap-3 mb-3 text-[11.5px] font-mono uppercase tracking-[0.22em] text-muted">
+                      <time dateTime={post.date}>{formatDate(post.date)}</time>
+                      <span className="w-4 h-px bg-faint" />
+                      <span>{post.readMinutes} min read</span>
+                    </div>
+                    <h2 className="text-2xl sm:text-3xl font-[family-name:var(--font-serif)] italic text-heading mb-3 group-hover:text-accent transition-colors duration-300">
+                      {post.title}
+                    </h2>
+                    <p className="text-body leading-relaxed mb-4">{post.summary}</p>
+                  </div>
+                  <EngravedIcon
+                    src={plateForTags(post.tags)}
+                    className="hidden sm:block w-20 h-20 shrink-0 mt-7 text-heading/60 group-hover:text-accent transition-colors duration-300"
+                  />
                 </div>
-                <h2 className="text-2xl sm:text-3xl font-[family-name:var(--font-serif)] italic text-heading mb-3 group-hover:text-accent transition-colors duration-300">
-                  {post.title}
-                </h2>
-                <p className="text-body leading-relaxed mb-4">{post.summary}</p>
               </Link>
               <div className="flex flex-wrap gap-2 items-center">
                 {post.tags.map((tag) => (

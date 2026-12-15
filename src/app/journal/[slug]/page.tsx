@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
+import EngravedIcon from "@/components/EngravedIcon";
 import Prose from "@/components/Prose";
 import ScrollReveal from "@/components/ScrollReveal";
 import ShareRow from "@/components/ShareRow";
@@ -10,6 +11,7 @@ import TableOfContents from "@/components/TableOfContents";
 import TldrCard from "@/components/TldrCard";
 import { getAllSlugs, getPostBySlug, posts } from "@/lib/posts";
 import { formatDate } from "@/lib/format";
+import { plateForTags } from "@/lib/plates";
 
 type Params = { slug: string };
 
@@ -149,6 +151,10 @@ export default async function PostPage({
           </Link>
 
           <header className="mb-12">
+            <EngravedIcon
+              src={plateForTags(post.tags)}
+              className="w-24 h-24 sm:w-28 sm:h-28 mb-8 text-heading/75"
+            />
             <div className="flex items-center gap-3 mb-5 text-[11.5px] font-mono uppercase tracking-[0.22em] text-muted">
               <time dateTime={post.date}>{formatDate(post.date)}</time>
               <span className="w-4 h-px bg-faint" />
