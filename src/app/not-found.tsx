@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import EngravedIcon from "@/components/EngravedIcon";
 
 export const metadata: Metadata = {
   title: {
@@ -28,6 +29,10 @@ export default function NotFound() {
       />
 
       <div className="relative text-center px-6 max-w-md mx-auto">
+        <EngravedIcon
+          src="/plates/plate-dns.png"
+          className="w-28 h-28 mx-auto mb-6 text-heading/70 animate-fade-in-scale"
+        />
         {/* 404 number with stacked depth */}
         <div className="relative inline-block">
           <p
