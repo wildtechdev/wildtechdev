@@ -346,7 +346,7 @@ export default function HomePage() {
 
       {/* Hero. min-h uses svh so iOS Safari's collapsing URL bar does not
           cause layout jumps; vh stays as the fallback for older browsers. */}
-      <section className="relative min-h-[92vh] min-h-[92svh] flex items-center justify-center overflow-hidden">
+      <section className="engraved-hatch relative min-h-[92vh] min-h-[92svh] flex items-center justify-center overflow-hidden">
         <HeroSpotlight />
         <div
           className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] rounded-full pointer-events-none animate-glow-pulse"

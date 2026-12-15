@@ -495,6 +495,25 @@ h3:hover .heading-anchor,
   }
 }
 
+/* ====== ENGRAVED HATCH TEXTURE ====== */
+/* Faint crosshatch "plate grain" built from the heading token, so it follows
+   both themes and survives forced dark modes. Keep the mix percentages tiny:
+   this should read as paper texture, never as lines. */
+@layer components {
+  .engraved-hatch {
+    background-image: repeating-linear-gradient(
+        45deg,
+        color-mix(in srgb, var(--color-heading) 3%, transparent) 0 1px,
+        transparent 1px 8px
+      ),
+      repeating-linear-gradient(
+        -45deg,
+        color-mix(in srgb, var(--color-heading) 2%, transparent) 0 1px,
+        transparent 1px 8px
+      );
+  }
+}
+
 /* ====== DIVIDER ====== */
 .divider-fade {
   width: 100%;

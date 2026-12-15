@@ -11,7 +11,7 @@ import TableOfContents from "@/components/TableOfContents";
 import TldrCard from "@/components/TldrCard";
 import { getAllSlugs, getPostBySlug, posts } from "@/lib/posts";
 import { formatDate } from "@/lib/format";
-import { plateForTags } from "@/lib/plates";
+import { ogPlateParam, plateForTags } from "@/lib/plates";
 
 type Params = { slug: string };
 
@@ -29,7 +29,7 @@ export async function generateMetadata({
   if (!post) {
     return { title: "Post not found" };
   }
-  const ogImage = `/api/og?title=${encodeURIComponent(post.title)}&kind=Journal`;
+  const ogImage = `/api/og?title=${encodeURIComponent(post.title)}&kind=Journal&plate=${ogPlateParam(plateForTags(post.tags))}`;
   return {
     title: post.title,
     description: post.summary,
@@ -71,7 +71,7 @@ export default async function PostPage({
     headline: post.title,
     description: post.summary,
     url: `https://www.wildtechdev.com/journal/${post.slug}`,
-    image: `https://www.wildtechdev.com/api/og?title=${encodeURIComponent(post.title)}&kind=Journal`,
+    image: `https://www.wildtechdev.com/api/og?title=${encodeURIComponent(post.title)}&kind=Journal&plate=${ogPlateParam(plateForTags(post.tags))}`,
     keywords: post.tags.join(", "),
     author: {
       "@type": "Person",
@@ -187,7 +187,11 @@ export default async function PostPage({
             />
           )}
 
-          <div className="border-t border-border pt-10">
+          <EngravedIcon
+            src="/plates/ornament-vine.png"
+            className="w-44 sm:w-56 h-9 sm:h-11 mx-auto mb-8 text-heading/45"
+          />
+          <div>
             <TableOfContents content={post.content} />
             <Prose content={post.content} />
           </div>

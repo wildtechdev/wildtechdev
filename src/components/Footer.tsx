@@ -1,4 +1,5 @@
 import Link from "next/link";
+import EngravedIcon from "@/components/EngravedIcon";
 import OpenPaletteButton from "@/components/OpenPaletteButton";
 import LogoMark from "@/components/LogoMark";
 
@@ -55,7 +56,7 @@ const socialLinks = [
 
 export default function Footer() {
   return (
-    <footer className="relative border-t border-border mt-auto overflow-hidden">
+    <footer className="engraved-hatch relative border-t border-border mt-auto overflow-hidden">
       <div
         className="absolute -bottom-32 left-1/2 -translate-x-1/2 w-[600px] h-[200px] rounded-full pointer-events-none section-glow"
         style={{
@@ -66,6 +67,10 @@ export default function Footer() {
       />
 
       <div className="relative max-w-7xl mx-auto px-6 lg:px-10 py-12">
+        <EngravedIcon
+          src="/plates/ornament-vine.png"
+          className="w-40 h-8 mx-auto mb-10 text-heading/35"
+        />
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
           {/* Wordmark + tagline + newsletter */}
           <div className="lg:col-span-5">
