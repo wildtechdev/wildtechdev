@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import EngravedIcon from "@/components/EngravedIcon";
 import ScrollReveal from "@/components/ScrollReveal";
 import Magnetic from "@/components/Magnetic";
 import Counter from "@/components/Counter";
@@ -238,121 +239,37 @@ const services = [
     title: "iOS Development",
     description:
       "Native apps built with Swift and SwiftUI, from first sketch to App Store launch.",
-    icon: (
-      <svg
-        className="w-5 h-5"
-        fill="none"
-        stroke="currentColor"
-        viewBox="0 0 24 24"
-        strokeWidth={1.5}
-      >
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          d="M10.5 1.5H8.25A2.25 2.25 0 006 3.75v16.5a2.25 2.25 0 002.25 2.25h7.5A2.25 2.25 0 0018 20.25V3.75a2.25 2.25 0 00-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3"
-        />
-      </svg>
-    ),
+    icon: "/icons/icon-ios.png",
   },
   {
     title: "Windows Development",
     description:
       "Desktop tools and utilities for productivity, data processing, and business operations.",
-    icon: (
-      <svg
-        className="w-5 h-5"
-        fill="none"
-        stroke="currentColor"
-        viewBox="0 0 24 24"
-        strokeWidth={1.5}
-      >
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          d="M9 17.25v1.007a3 3 0 01-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0115 18.257V17.25m6-12V15a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 15V5.25A2.25 2.25 0 015.25 3h13.5A2.25 2.25 0 0121 5.25z"
-        />
-      </svg>
-    ),
+    icon: "/icons/icon-windows.png",
   },
   {
     title: "Web Development",
     description:
       "Fast, responsive sites and web apps built with Next.js, React, and Tailwind.",
-    icon: (
-      <svg
-        className="w-5 h-5"
-        fill="none"
-        stroke="currentColor"
-        viewBox="0 0 24 24"
-        strokeWidth={1.5}
-      >
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5a17.92 17.92 0 01-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418"
-        />
-      </svg>
-    ),
+    icon: "/icons/icon-web.png",
   },
   {
     title: "App Store Optimization",
     description:
       "Keyword strategy, screenshot design, and review management to increase downloads.",
-    icon: (
-      <svg
-        className="w-5 h-5"
-        fill="none"
-        stroke="currentColor"
-        viewBox="0 0 24 24"
-        strokeWidth={1.5}
-      >
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z"
-        />
-      </svg>
-    ),
+    icon: "/icons/icon-aso.png",
   },
   {
     title: "Systems Integration",
     description:
       "Connecting software, hardware, and third-party platforms into one clean workflow.",
-    icon: (
-      <svg
-        className="w-5 h-5"
-        fill="none"
-        stroke="currentColor"
-        viewBox="0 0 24 24"
-        strokeWidth={1.5}
-      >
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          d="M14.25 6.087c0-.355.186-.676.401-.959.221-.29.349-.634.349-1.003 0-1.036-1.007-1.875-2.25-1.875s-2.25.84-2.25 1.875c0 .369.128.713.349 1.003.215.283.401.604.401.959v0a.64.64 0 01-.657.643 48.39 48.39 0 01-4.163-.3c.186 1.613.95 3.033 2.07 4.017v0a.64.64 0 01.142.79 7.48 7.48 0 01-1.17 1.622c1.768.96 3.83 1.016 5.635.134a.64.64 0 01.673.053 7.49 7.49 0 002.378 1.236.64.64 0 01.437.584v0c0 .385-.18.738-.434 1.004-.258.27-.566.596-.566 1.008 0 1.036 1.007 1.875 2.25 1.875s2.25-.84 2.25-1.875c0-.412-.308-.738-.566-1.008a1.407 1.407 0 01-.434-1.004v0a.64.64 0 01.437-.584 7.49 7.49 0 002.378-1.236.64.64 0 01.673-.053c1.805.882 3.867.826 5.635-.134a7.48 7.48 0 01-1.17-1.622.64.64 0 01.142-.79c1.12-.984 1.884-2.404 2.07-4.017a48.39 48.39 0 01-4.163.3.64.64 0 01-.657-.643v0c0-.355.186-.676.401-.959.221-.29.349-.634.349-1.003 0-1.036-1.007-1.875-2.25-1.875s-2.25.84-2.25 1.875c0 .369.128.713.349 1.003.215.283.401.604.401.959v0"
-        />
-      </svg>
-    ),
+    icon: "/icons/icon-integration.png",
   },
   {
     title: "Hardware Solutions",
     description:
       "Sensor networks, embedded systems, and IoT monitoring backed by reliable software.",
-    icon: (
-      <svg
-        className="w-5 h-5"
-        fill="none"
-        stroke="currentColor"
-        viewBox="0 0 24 24"
-        strokeWidth={1.5}
-      >
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          d="M8.25 3v1.5M4.5 8.25H3m18 0h-1.5M4.5 12H3m18 0h-1.5m-15 3.75H3m18 0h-1.5M8.25 19.5V21M12 3v1.5m0 15V21m3.75-18v1.5m0 15V21m-9-1.5h10.5a2.25 2.25 0 002.25-2.25V6.75a2.25 2.25 0 00-2.25-2.25H6.75A2.25 2.25 0 004.5 6.75v10.5a2.25 2.25 0 002.25 2.25zm.75-12h9v9h-9v-9z"
-        />
-      </svg>
-    ),
+    icon: "/icons/icon-hardware.png",
   },
 ];
 
@@ -749,9 +666,10 @@ export default function HomePage() {
                     aria-hidden="true"
                   />
                   <div className="relative flex items-center gap-5 flex-1 min-w-0">
-                    <span className="text-faint group-hover:text-accent transition-colors duration-500 shrink-0">
-                      {service.icon}
-                    </span>
+                    <EngravedIcon
+                      src={service.icon}
+                      className="w-10 h-10 sm:w-11 sm:h-11 shrink-0 text-heading/60 group-hover:text-accent transition-colors duration-500"
+                    />
                     <div className="flex-1 min-w-0 flex flex-col sm:flex-row sm:items-baseline sm:gap-6">
                       <h3 className="text-xl sm:text-2xl font-[family-name:var(--font-sans)] font-semibold text-heading transition-all duration-500 group-hover:translate-x-1 group-hover:text-accent shrink-0">
                         {service.title}
