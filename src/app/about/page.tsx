@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
+import EngravedIcon from "@/components/EngravedIcon";
 import ScrollReveal from "@/components/ScrollReveal";
 
 export const metadata: Metadata = {
@@ -124,6 +125,10 @@ export default function AboutPage() {
         <div className="relative max-w-4xl mx-auto px-6 lg:px-8">
           {/* Company */}
           <div className="mb-24 animate-fade-in-up">
+            <EngravedIcon
+              src="/plates/plate-charleston.png"
+              className="w-32 h-32 lg:w-40 lg:h-40 mb-8 text-heading/75"
+            />
             <p className="section-label text-xs uppercase tracking-[0.18em] text-muted mb-3 font-[family-name:var(--font-sans)]">
               About
             </p>
