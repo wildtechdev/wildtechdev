@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
+import EngravedIcon from "@/components/EngravedIcon";
 import ProductMockup from "@/components/ProductMockup";
 import Prose from "@/components/Prose";
 import ScrollReveal from "@/components/ScrollReveal";
@@ -10,6 +11,7 @@ import {
   getAllCaseStudySlugs,
   getCaseStudyBySlug,
 } from "@/lib/work";
+import { ogPlateParam, plateForWorkSlug } from "@/lib/plates";
 
 type Params = { slug: string };
 
@@ -25,7 +27,8 @@ export async function generateMetadata({
   const { slug } = await params;
   const cs = getCaseStudyBySlug(slug);
   if (!cs) return { title: "Case study not found" };
-  const ogImage = `/api/og?title=${encodeURIComponent(cs.product)}&kind=${encodeURIComponent("Case Study")}`;
+  const plate = plateForWorkSlug(cs.slug);
+  const ogImage = `/api/og?title=${encodeURIComponent(cs.product)}&kind=${encodeURIComponent("Case Study")}${plate ? `&plate=${ogPlateParam(plate)}` : ""}`;
   return {
     title: `${cs.product} case study`,
     description: cs.summary,
@@ -63,13 +66,16 @@ export default async function CaseStudyPage({
   const prev =
     caseStudies[(currentIndex - 1 + caseStudies.length) % caseStudies.length];
 
+  const plate = plateForWorkSlug(cs.slug);
+  const ogImage = `/api/og?title=${encodeURIComponent(cs.product)}&kind=${encodeURIComponent("Case Study")}${plate ? `&plate=${ogPlateParam(plate)}` : ""}`;
+
   const articleJsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: `${cs.product}: ${cs.title}`,
     description: cs.summary,
     url: `https://www.wildtechdev.com/work/${cs.slug}`,
-    image: `https://www.wildtechdev.com/api/og?title=${encodeURIComponent(cs.product)}&kind=${encodeURIComponent("Case Study")}`,
+    image: `https://www.wildtechdev.com${ogImage}`,
     author: {
       "@type": "Organization",
       name: "WildTech Development",
@@ -139,6 +145,12 @@ export default async function CaseStudyPage({
                 stacked on mobile with the mockup below the title. */}
             <div className="flex flex-col lg:flex-row lg:items-start gap-10 lg:gap-16 mb-12">
               <div className="flex-1 min-w-0">
+                {plate && (
+                  <EngravedIcon
+                    src={plate}
+                    className="w-24 h-24 sm:w-28 sm:h-28 mb-8 text-heading/75"
+                  />
+                )}
                 <p className="text-xs font-mono tracking-[0.2em] text-accent mb-3">
                   {cs.year}
                   <span className="text-muted">
