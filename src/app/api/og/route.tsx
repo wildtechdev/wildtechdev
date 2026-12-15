@@ -3,14 +3,22 @@ import { ImageResponse } from "next/og";
 export const runtime = "edge";
 
 // Dynamic Open Graph image generator.
-// Usage: /api/og?title=Something&kind=Journal
+// Usage: /api/og?title=Something&kind=Journal&plate=plate-security
 // The image renders the WildTech wordmark, an optional kind label, and the
 // title in serif italic on the dark brand background with a burgundy accent.
+// `plate` names a cream engraving in public/og-plates (basename only) drawn
+// on the right side of the card.
 
 export async function GET(request: Request) {
   const { searchParams } = new URL(request.url);
   const titleParam = searchParams.get("title") ?? "WildTech Development";
   const kind = searchParams.get("kind"); // e.g. "Journal", "Work", "Page"
+  const plateParam = searchParams.get("plate");
+  const plate =
+    plateParam && /^[a-z0-9-]{1,60}$/.test(plateParam) ? plateParam : null;
+  const plateUrl = plate
+    ? new URL(`/og-plates/${plate}.png`, request.url).toString()
+    : null;
 
   const title = titleParam.length > 120 ? titleParam.slice(0, 117) + "..." : titleParam;
 
@@ -70,7 +78,7 @@ export async function GET(request: Request) {
           </span>
           <span
             style={{
-              display: "inline-block",
+              display: "block",
               width: 10,
               height: 10,
               borderRadius: 9999,
@@ -95,6 +103,23 @@ export async function GET(request: Request) {
           )}
         </div>
 
+        {/* Engraved plate, cream white-line on the dark ground */}
+        {plateUrl && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={plateUrl}
+            alt=""
+            width={300}
+            height={300}
+            style={{
+              position: "absolute",
+              right: 80,
+              top: 165,
+              opacity: 0.85,
+            }}
+          />
+        )}
+
         {/* Title */}
         <div
           style={{
@@ -102,7 +127,7 @@ export async function GET(request: Request) {
             lineHeight: 1.08,
             fontStyle: "italic",
             color: "#f5f6f8",
-            maxWidth: 1000,
+            maxWidth: plateUrl ? 760 : 1000,
             display: "flex",
           }}
         >
