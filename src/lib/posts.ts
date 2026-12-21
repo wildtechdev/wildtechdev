@@ -34,6 +34,112 @@ export type Post = {
 
 const allPosts: Post[] = [
   {
+    slug: "small-business-website-photos",
+    title:
+      "Better website photos with the phone in your pocket: a shot list for small businesses",
+    summary:
+      "Real photos of your place, your people, and your work build trust faster than stock images, and a phone is good enough to take them. The six shots every business should have, three habits that make phone photos look professional, and what to do before you upload.",
+    date: "2026-12-21",
+    readMinutes: 8,
+    tags: ["Web", "Small Business", "Tutorial"],
+    content: `Most small business websites I look at have the same weak spot, and it is not the design or the wording. It is the photos. A blurry shot of the storefront from five years ago, a stock photo of people in suits shaking hands, and a logo stretched to fill the top of the page.
+
+Here is the thing: the phone in your pocket is good enough to fix all of that. You do not need a photographer for the everyday pictures on your website and your Google listing. You need a short list of what to shoot, a few habits that make any phone photo look better, and twenty minutes of cleanup before you upload.
+
+This post covers all three, in plain English.
+
+## Why real photos beat stock photos
+
+When a customer is deciding between you and the business down the road, they are really asking one question: "Can I trust these people?" Photos answer that faster than anything you write.
+
+Stock photos answer it badly. Customers have seen the same smiling call center worker on a dozen other websites, and they can tell. A slightly imperfect photo of your actual crew, your actual shop, and your actual finished work says "we are real and this is what you get." That is worth more than any polished image you can buy.
+
+Real photos also do double duty. The same pictures that go on your website belong on your Google Business Profile, which is often the first thing people see when they search for what you do. [Our local SEO guide](/journal/local-seo-basics-small-business) explains why a profile with fresh, real photos tends to get more attention than one with a logo and an old storefront shot.
+
+## The shot list: six photos every business should have
+
+You do not need hundreds of photos. You need the right handful, kept up to date. Here is the list I give people:
+
+![A shot list of six photos every small business website needs: the front of your building, you and your team, your work in progress, the finished result, the inside of your space, and the details that make you different. Below it, three habits: use window light, hold the phone steady, and keep the background clean](/journal/small-business-website-photos-shot-list.svg "The six-photo shot list, plus the three habits that matter most")
+
+1. **The outside of your place.** Shoot the front of your building, shop, or office the way a first-time customer sees it pulling into the lot. This helps people recognize you when they arrive. If you work out of a truck or van, the truck with your name on it is your storefront.
+
+2. **You and your team.** People buy from people. A friendly, well-lit photo of the owner and a group shot of the crew make a bigger difference than almost anything else on an About page.
+
+3. **Work in progress.** Hands doing the work: a stylist in West Ashley mid-cut, a roofer in Goose Creek laying shingles, a baker shaping dough. These show skill and care in a way a finished product cannot.
+
+4. **The finished result.** The plated dish, the clean kitchen after a remodel, the landscaped yard. If you can, take a "before" photo too, from the same spot, so you can show the change side by side.
+
+5. **The inside of your space.** If customers come to you, show them what they are walking into: the waiting area, the counter, the dining room. It takes the uncertainty out of the first visit.
+
+6. **The details that make you different.** The custom tool you built, the local ingredients, the view from your patio on Johns Island. Whatever you mention when you are bragging to a friend, photograph it.
+
+A quick note on people: always ask before you photograph a customer or an employee for your website, and respect a "no." It is simple courtesy, and it avoids an awkward conversation later.
+
+## Three habits that make phone photos look professional
+
+The difference between an amateur photo and a good one is rarely the camera. It is almost always light, steadiness, and what is in the background.
+
+### Use soft, natural light
+
+Light matters more than anything else. Turn off the flash, which flattens everything and creates harsh shadows. Instead, put your subject near a window, or step outside.
+
+Outdoors, midday sun is the hardest light to work with because it casts dark shadows under eyes and hats. Here in the Lowcountry that summer sun is fierce. Shoot in the morning, the late afternoon, or on an overcast day, when the light is softer and more even. Cloudy days are secretly great for photos.
+
+One more rule: keep the light in front of your subject, not behind them. If someone stands in front of a bright window, the phone exposes for the window and your subject turns into a dark silhouette.
+
+### Hold the phone steady and level
+
+- Wipe the lens first. Phone lenses live in pockets and pick up fingerprints, which make photos look hazy. This one habit fixes a surprising number of bad pictures.
+- Hold the phone with both hands and tuck your elbows in, or lean against a wall or a doorframe.
+- Tap the screen on your subject to tell the phone what to focus on.
+- Turn on the grid lines in your camera settings. They help keep walls and horizons straight, which is the fastest way to make a photo look intentional.
+
+### Clean up the background
+
+Before you press the button, look at the edges of the screen, not just the middle. Move the trash can, the stack of boxes, the extension cord, and the coffee cup. A clean background makes the subject look better and makes your business look more organized.
+
+Also think about orientation. For your website's big banner at the top of a page, shoot horizontally (hold the phone sideways). For social media and some profile spots, vertical works fine. When in doubt, take both.
+
+## Before you upload: three quick steps
+
+You have your photos. Do not upload them straight from your phone yet.
+
+### 1. Resize them
+
+A photo straight off a modern phone is far bigger than any website needs, and giant images are one of the most common reasons small business sites load slowly. Shrink each photo to roughly the size it will appear on the page before uploading. [My post on website speed](/journal/small-business-website-speed) walks through how to do this with free tools, and why it matters so much.
+
+### 2. Give each photo a sensible name and a description
+
+Rename files from something like IMG_4821.jpg to something that describes them, like summerville-kitchen-remodel-after.jpg. It helps you find them later, and search engines read file names too.
+
+Most website builders also have a box for **alt text** when you add an image. Alt text is a short written description of the photo. Screen readers (software that reads web pages aloud for people who are blind or have low vision) speak it out loud, and it shows up if the image fails to load. Describe what is actually in the picture in one plain sentence, like "Finished screened porch with ceiling fan and wood floors." Skip stuffing it with keywords.
+
+### 3. Keep edits light
+
+A little brightening or straightening is fine. Heavy filters are not, especially on your Google listing. Google's own [tips for Business Profile photos](https://support.google.com/business/answer/6123536) ask for photos that are in focus and well lit, without significant alterations or excessive filters, and in JPG or PNG format. The goal is to show customers what they will actually get, so the photo should look like real life on a good day.
+
+## Do not lose them
+
+Good photos of your work become one of your most valuable marketing assets over time, and they are easy to lose. They sit on one phone, and phones get dropped in the harbor. Make a habit of moving your best business photos into a shared folder and a real backup. [My plain-English backup plan](/journal/small-business-backup-plan) covers how to set that up so one lost phone does not take years of before-and-after shots with it.
+
+## When to hire a photographer
+
+A phone covers the everyday photos. A professional is worth it for a few specific things: a polished headshot for the owner, the main photo at the top of your homepage, and anything where the photo itself is the product, like a restaurant menu or a high-end remodel portfolio.
+
+A common approach is to hire a pro once for the hero shots, then keep the site fresh with your own phone photos every few weeks. Old photos make a business look like it stopped paying attention; new ones show you are open and busy.
+
+## Your next steps this week
+
+- Pick a bright, overcast morning and walk through the six-photo shot list.
+- Wipe the lens, turn on the grid, and turn off the flash before you start.
+- Choose the best shot of each, resize them, and give them sensible names and alt text.
+- Replace any stock photos and outdated pictures on your homepage and Google Business Profile.
+- Put a reminder on your calendar to take a few new photos every month.
+
+If you would like help getting your new photos onto your website properly, or a second opinion on which pictures are doing you favors and which ones are not, that is work I do for local businesses. Send me a note through the contact form and I will take a look.`,
+  },
+  {
     slug: "small-business-backup-plan",
     title:
       "If your computer died tomorrow, what would your business lose? A plain-English backup plan",

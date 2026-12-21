@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+  <title id="t">The six-photo shot list for a small business website</title>
+  <desc id="d">Six photos every small business website needs: the outside of your place, you and your team, work in progress, the finished result, the inside of your space, and the details that make you different. Below, three habits: soft natural light, a steady and level phone, and a clean background.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#2a2a2a">
+    <text x="600" y="62" text-anchor="middle" font-size="34" font-weight="700">The six-photo shot list</text>
+    <text x="600" y="102" text-anchor="middle" font-size="22" fill="#4b5563">Shoot these with your phone, then refresh them every few weeks</text>
+    <rect x="50" y="140" width="350" height="145" rx="14" fill="#ffffff" stroke="#63171d" stroke-width="3"/>
+    <circle cx="98" cy="190" r="26" fill="#63171d"/>
+    <text x="98" y="199" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">1</text>
+    <text x="140" y="200" font-size="28" font-weight="700">Outside</text>
+    <text x="78" y="252" font-size="22" fill="#4b5563">Your front door or truck</text>
+    <rect x="425" y="140" width="350" height="145" rx="14" fill="#ffffff" stroke="#63171d" stroke-width="3"/>
+    <circle cx="473" cy="190" r="26" fill="#63171d"/>
+    <text x="473" y="199" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">2</text>
+    <text x="515" y="200" font-size="28" font-weight="700">People</text>
+    <text x="453" y="252" font-size="22" fill="#4b5563">You and your team</text>
+    <rect x="800" y="140" width="350" height="145" rx="14" fill="#ffffff" stroke="#63171d" stroke-width="3"/>
+    <circle cx="848" cy="190" r="26" fill="#63171d"/>
+    <text x="848" y="199" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">3</text>
+    <text x="890" y="200" font-size="28" font-weight="700">In progress</text>
+    <text x="828" y="252" font-size="22" fill="#4b5563">Hands doing the work</text>
+    <rect x="50" y="305" width="350" height="145" rx="14" fill="#ffffff" stroke="#63171d" stroke-width="3"/>
+    <circle cx="98" cy="355" r="26" fill="#63171d"/>
+    <text x="98" y="364" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">4</text>
+    <text x="140" y="365" font-size="28" font-weight="700">Finished</text>
+    <text x="78" y="417" font-size="22" fill="#4b5563">The result (plus a before)</text>
+    <rect x="425" y="305" width="350" height="145" rx="14" fill="#ffffff" stroke="#63171d" stroke-width="3"/>
+    <circle cx="473" cy="355" r="26" fill="#63171d"/>
+    <text x="473" y="364" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">5</text>
+    <text x="515" y="365" font-size="28" font-weight="700">Inside</text>
+    <text x="453" y="417" font-size="22" fill="#4b5563">What customers walk into</text>
+    <rect x="800" y="305" width="350" height="145" rx="14" fill="#ffffff" stroke="#63171d" stroke-width="3"/>
+    <circle cx="848" cy="355" r="26" fill="#63171d"/>
+    <text x="848" y="364" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">6</text>
+    <text x="890" y="365" font-size="28" font-weight="700">Details</text>
+    <text x="828" y="417" font-size="22" fill="#4b5563">What makes you different</text>
+    <text x="600" y="500" text-anchor="middle" font-size="22" font-weight="600" fill="#4b5563">THREE HABITS THAT MATTER MOST</text>
+    <rect x="50" y="520" width="350" height="120" rx="14" fill="#e5e7eb"/>
+    <text x="225" y="568" text-anchor="middle" font-size="25" font-weight="700" fill="#63171d">Soft, natural light</text>
+    <text x="225" y="608" text-anchor="middle" font-size="22">No flash, light in front</text>
+    <rect x="425" y="520" width="350" height="120" rx="14" fill="#e5e7eb"/>
+    <text x="600" y="568" text-anchor="middle" font-size="25" font-weight="700" fill="#63171d">Steady and level</text>
+    <text x="600" y="608" text-anchor="middle" font-size="22">Wipe lens, turn on grid</text>
+    <rect x="800" y="520" width="350" height="120" rx="14" fill="#e5e7eb"/>
+    <text x="975" y="568" text-anchor="middle" font-size="25" font-weight="700" fill="#63171d">Clean background</text>
+    <text x="975" y="608" text-anchor="middle" font-size="22">Check the edges first</text>
+  </g>
+</svg>
